@@ -94,3 +94,26 @@ span{
   color: ;
 }
 
+/* Petit écran (ex: petits téléphones, ~320–375px) */
+@media (max-width: 375px) {
+  .container {
+    width: calc(100% - 40px);
+    padding: 24px;
+  }
+  h1 { font-size: 1.8rem; }
+  p  { font-size: 16px; }
+  input, button { padding: 14px; font-size: 18px; }
+}
+
+/* Téléphones moyens (ex: 360–480px) */
+@media (min-width: 376px) and (max-width: 480px) {
+  .container { width: calc(100% - 48px); padding: 30px; }
+  h1 { font-size: 2.2rem; }
+  p  { font-size: 18px; }
+}
+
+/* Grandes téléphones / petits tablettes (481–768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .container { width: 90%; max-width: 640px; padding: 36px; }
+  h1 { font-size: 2.6rem; }
+}
